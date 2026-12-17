@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Norme Cyber — Guida a NIS2, normativa UE/italiana e interventi ACN</title>
+  <meta name="description" content="Guida consultabile alla normativa europea e italiana sulla sicurezza informatica: settori NIS2, leggi UE e italiane, interventi pubblici dei funzionari ACN (ultimo anno).">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenuto">Salta al contenuto</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Norme Cyber — torna all'inizio">
+        <span class="brand-mark" aria-hidden="true">NC</span>
+        <span class="brand-text">Norme<span>Cyber</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Navigazione principale">
+        <a href="#settori">Settori NIS2</a>
+        <a href="#normativa-ue">Normativa UE</a>
+        <a href="#normativa-italia">Normativa italiana</a>
+        <a href="#insight-acn">Interventi ACN</a>
+        <a href="#fonti">Fonti</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenuto">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <p class="eyebrow">Normativa cybersicurezza · Europa e Italia</p>
+        <h1 id="hero-title">La sicurezza informatica,<br>spiegata norma per norma.</h1>
+        <p class="hero-lead">
+          Una guida consultabile alla normativa europea e italiana che impatta sulla sicurezza cyber.
+          Si parte dai settori della direttiva NIS2 e si aggiungono approfondimenti sugli interventi
+          pubblici dei funzionari dell'ACN dell'ultimo anno.
+        </p>
+
+        <div class="search-wrap">
+          <label class="sr-only" for="search">Cerca nel sito</label>
+          <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+          <input id="search" type="search" placeholder="Cerca un settore, una norma, un funzionario… (es. sanità, DORA, Quacivi)" autocomplete="off">
+          <button id="search-clear" class="search-clear" type="button" hidden aria-label="Cancella ricerca">✕</button>
+        </div>
+        <p id="search-status" class="search-status" role="status" aria-live="polite" hidden></p>
+
+        <dl class="hero-stats">
+          <div><dt>18</dt><dd>settori NIS2<br><span>11 altamente critici · 7 critici</span></dd></div>
+          <div><dt>21.500</dt><dd>soggetti NIS in Italia<br><span>dati ACN, ottobre 2026</span></dd></div>
+          <div><dt>3.271</dt><dd>eventi cyber nei primi 9 mesi 2026<br><span>dati CSIRT Italia, ottobre 2026</span></dd></div>
+          <div><dt>8</dt><dd>interventi ACN dell'ultimo anno<br><span>dic 2025 – nov 2026</span></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- SETTORI NIS2 -->
+    <section class="section" id="settori" aria-labelledby="settori-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Punto di partenza</p>
+          <h2 id="settori-title">I settori coperti dalla NIS2</h2>
+          <p class="section-lead">
+            La direttiva NIS2, recepita in Italia con il <strong>D.Lgs. 138/2024</strong>, copre 18 settori.
+            Si dividono in <strong>settori altamente critici</strong> e <strong>settori critici</strong>.
+            Gli obblighi valgono per le medie e grandi imprese (in alcuni casi anche per le piccole) e per
+            numerose pubbliche amministrazioni.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filtra i settori NIS2">
+          <button class="chip is-active" type="button" data-sector-filter="all">Tutti (18)</button>
+          <button class="chip" type="button" data-sector-filter="alta">Altamente critici (11)</button>
+          <button class="chip" type="button" data-sector-filter="critica">Critici (7)</button>
+        </div>
+
+        <div id="sectors-grid" class="grid grid-sectors"></div>
+        <p id="sectors-empty" class="empty-state" hidden>Nessun settore corrisponde alla ricerca.</p>
+
+        <div class="callout">
+          <h3>Obblighi principali per i soggetti NIS</h3>
+          <ul class="check-list">
+            <li><strong>Registrazione</strong> sulla piattaforma ACN dal 1° gennaio al 28 febbraio di ogni anno, con i dati richiesti e il punto di contatto.</li>
+            <li><strong>Misure di sicurezza</strong> tecniche, operative e organizzative adeguate al rischio (incluse catena di fornitura, backup, MFA, aggiornamenti).</li>
+            <li><strong>Notifica incidenti</strong> al CSIRT Italia: pre-notifica entro 24 ore, notifica entro 72 ore, relazione finale entro un mese.</li>
+            <li><strong>Responsabilità degli organi amministrativi</strong> e sanzioni amministrative pecuniarie allineate al GDPR.</li>
+          </ul>
+          <p class="callout-source">Fonte: <a href="https://www.acn.gov.it/portale/nis/la-normativa" target="_blank" rel="noopener">ACN — La normativa NIS</a> · <a href="https://www.acn.gov.it/portale/nis/ambito" target="_blank" rel="noopener">ACN — Ambito di applicazione</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- NORMATIVA UE -->
+    <section class="section section-alt" id="normativa-ue" aria-labelledby="ue-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Unione europea</p>
+          <h2 id="ue-title">La normativa europea</h2>
+          <p class="section-lead">
+            Regolamenti e direttive che definiscono obblighi di cybersecurity, resilienza e protezione dei dati.
+            I regolamenti si applicano direttamente; le direttive vanno recepite negli Stati membri.
+          </p>
+        </div>
+        <div id="eu-grid" class="grid grid-laws"></div>
+        <p id="eu-empty" class="empty-state" hidden>Nessuna norma europea corrisponde alla ricerca.</p>
+      </div>
+    </section>
+
+    <!-- NORMATIVA ITALIANA -->
+    <section class="section" id="normativa-italia" aria-labelledby="it-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Italia</p>
+          <h2 id="it-title">La normativa italiana</h2>
+          <p class="section-lead">
+            Decreti e leggi che attuano le norme europee, istituiscono l'ACN e rafforzano la cybersicurezza nazionale.
+          </p>
+        </div>
+        <div id="it-grid" class="grid grid-laws"></div>
+        <p id="it-empty" class="empty-state" hidden>Nessuna norma italiana corrisponde alla ricerca.</p>
+      </div>
+    </section>
+
+    <!-- INSIGHT ACN -->
+    <section class="section section-alt" id="insight-acn" aria-labelledby="acn-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Ultimo anno · dicembre 2025 – novembre 2026</p>
+          <h2 id="acn-title">Interventi pubblici dei funzionari ACN</h2>
+          <p class="section-lead">
+            Audizioni parlamentari, convegni e interviste dei vertici dell'Agenzia per la Cybersicurezza Nazionale.
+            Ogni scheda cita la fonte ufficiale ACN o parlamentare. Le frasi tra virgolette sono riportate dalle fonti.
+          </p>
+        </div>
+        <div id="insights-list" class="timeline"></div>
+        <p id="insights-empty" class="empty-state" hidden>Nessun intervento corrisponde alla ricerca.</p>
+      </div>
+    </section>
+
+    <!-- FONTI -->
+    <section class="section" id="fonti" aria-labelledby="fonti-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Trasparenza</p>
+          <h2 id="fonti-title">Fonti e metodo</h2>
+          <p class="section-lead">
+            Il sito è informativo e non ufficiale: non sostituisce i testi di legge. I contenuti sono
+            compilati a partire dalle fonti pubbliche elencate qui sotto, consultate il 17 dicembre 2026.
+          </p>
+        </div>
+        <div class="sources-grid">
+          <article class="source-card">
+            <h3>Testi normativi</h3>
+            <ul class="link-list">
+              <li><a href="https://eur-lex.europa.eu/eli/dir/2022/2555/oj/ita" target="_blank" rel="noopener">Direttiva (UE) 2022/2555 — NIS2 (EUR-Lex)</a></li>
+              <li><a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2024-09-04;138!vig=" target="_blank" rel="noopener">D.Lgs. 4 settembre 2024, n. 138 — NIS2 (Normattiva)</a></li>
+              <li><a href="https://www.normattiva.it/eli/id/2024/09/23/24G00150/CONSOLIDATED" target="_blank" rel="noopener">D.Lgs. 4 settembre 2024, n. 134 — CER (Normattiva)</a></li>
+              <li><a href="https://www.normattiva.it/eli/id/2024/07/02/24G00108/CONSOLIDATED" target="_blank" rel="noopener">Legge 28 giugno 2024, n. 90 (Normattiva)</a></li>
+              <li><a href="https://www.gazzettaufficiale.it/eli/id/2025/09/25/25G00143/sg" target="_blank" rel="noopener">Legge 23 settembre 2025, n. 132 — IA (Gazzetta Ufficiale)</a></li>
+            </ul>
+          </article>
+          <article class="source-card">
+            <h3>ACN e CSIRT Italia</h3>
+            <ul class="link-list">
+              <li><a href="https://www.acn.gov.it/portale/nis/la-normativa" target="_blank" rel="noopener">ACN — La normativa NIS</a></li>
+              <li><a href="https://www.acn.gov.it/portale/nis/ambito" target="_blank" rel="noopener">ACN — Ambito di applicazione</a></li>
+              <li><a href="https://www.acn.gov.it/portale/faq/nis/profili-generali" target="_blank" rel="noopener">ACN — FAQ NIS</a></li>
+              <li><a href="https://www.acn.gov.it/portale/comunicazione" target="_blank" rel="noopener">ACN — Comunicazione e interventi</a></li>
+              <li><a href="https://www.acn.gov.it/portale/csirt-italia" target="_blank" rel="noopener">CSIRT Italia</a></li>
+            </ul>
+          </article>
+          <article class="source-card">
+            <h3>Parlamento e istituzioni</h3>
+            <ul class="link-list">
+              <li><a href="https://www.senato.it" target="_blank" rel="noopener">Senato della Repubblica — audizioni</a></li>
+              <li><a href="https://www.camera.it" target="_blank" rel="noopener">Camera dei deputati — audizioni</a></li>
+              <li><a href="https://digital-strategy.ec.europa.eu/en/policies/cyber-solidarity" target="_blank" rel="noopener">Commissione europea — Cyber Solidarity Act</a></li>
+              <li><a href="https://digital-strategy.ec.europa.eu/en/policies/cra-summary" target="_blank" rel="noopener">Commissione europea — CRA</a></li>
+              <li><a href="https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai" target="_blank" rel="noopener">Commissione europea — AI Act</a></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="brand brand-footer"><span class="brand-mark" aria-hidden="true">NC</span> Norme<span>Cyber</span></p>
+        <p class="footer-note">Sito informativo non ufficiale · Contenuti aggiornati al 17 dicembre 2026.<br>Non sostituisce i testi di legge né le indicazioni ufficiali dell'ACN.</p>
+      </div>
+      <a class="to-top" href="#top">↑ Torna su</a>
+    </div>
+  </footer>
+
+  <noscript>
+    <p class="noscript">Questo sito usa JavaScript per mostrare i contenuti. Attivalo per consultare la guida.</p>
+  </noscript>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
